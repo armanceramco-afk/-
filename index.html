@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./styles.css"><title>دستیار سرمایه‌گذاری</title></head>
+<body><header><div><small>نسخه آزمایشی شخصی</small><h1>دستیار سرمایه‌گذاری</h1></div><span>نسخه محلی</span></header>
+<main>
+<section class="card"><h2>نمای کلی سرمایه‌گذاری</h2><p>داشبورد شخصی برای بررسی بازارها و ثبت تصمیم‌ها.</p><aside>توجه: این نسخه داده نمونه/زنده بازار ندارد و توصیه خریدوفروش ارائه نمی‌کند.</aside></section>
+<section class="markets">
+<article class="card">🇮🇷 <b>بورس ایران</b><small>کدال · TSETMC</small></article>
+<article class="card">₿ <b>رمزارزها</b><small>قیمت · آن‌چین</small></article>
+<article class="card">🪙 <b>طلا و ارز</b><small>اونس · نرخ ارز</small></article>
+<article class="card">🥈 <b>نقره</b><small>قیمت · عرضه و تقاضا</small></article>
+<article class="card">🌐 <b>سهام خارجی</b><small>گزارش شرکت‌ها</small></article>
+<article class="card">📊 <b>ETF خارجی</b><small>NAV · هزینه · ترکیب</small></article></section>
+<section class="card"><div class="row"><h2>سبد دارایی من</h2><button id="add">افزودن دارایی</button></div>
+<div class="tablewrap"><table><thead><tr><th>دارایی</th><th>بازار</th><th>مقدار</th><th>ارز</th><th></th></tr></thead><tbody id="assets"><tr><td colspan="5">هنوز دارایی ثبت نشده است.</td></tr></tbody></table></div><small>ذخیره‌سازی در همین مرورگر انجام می‌شود.</small></section>
+<section class="card"><h2>یادداشت تحلیلی</h2><label>دارایی یا نماد</label><input id="title" placeholder="مثلاً BTC، فولاد یا صندوق طلا"><label>فرضیه، دلایل و ریسک‌ها</label><textarea id="note" rows="4"></textarea><button id="save" class="wide">ذخیره یادداشت</button><div id="notes"></div></section>
+<section class="card"><h2>مراحل توسعه</h2><ol><li>پروفایل سرمایه‌گذار و سبد دارایی</li><li>اتصال منابع داده معتبر</li><li>موتور محاسبات بنیادی و تکنیکال</li><li>اتصال امن تحلیلگرهای هوش مصنوعی</li><li>گزارش مقایسه‌ای و پایش عملکرد</li></ol></section>
+</main><nav><a href="#">⌂<small>خانه</small></a><a href="#assets">▤<small>سبد</small></a><a href="#note">⌕<small>تحلیل</small></a></nav>
+<dialog id="dlg"><form id="form"><div class="row"><h2>افزودن دارایی</h2><button type="button" id="close">✕</button></div>
+<label>نام یا نماد</label><input id="name" required><label>بازار</label><select id="market"><option>بورس ایران</option><option>رمزارزها</option><option>طلا و ارز</option><option>نقره</option><option>سهام خارجی</option><option>ETF خارجی</option></select>
+<label>مقدار</label><input id="amount" type="number" min="0" step="any" required><label>ارز</label><select id="currency"><option>تومان</option><option>دلار</option><option>USDT</option><option>سایر</option></select><button class="wide">ذخیره</button></form></dialog>
+<script src="./app.js"></script></body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "دستیار سرمایه‌گذاری شخصی",
+  "short_name": "دستیار سرمایه",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "داشبورد شخصی تحلیل و مدیریت سرمایه",
+  "icons": []
+}
